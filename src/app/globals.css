@@ -1,0 +1,613 @@
+@import "tailwindcss";
+@import "../components/invitation/book-flip/book-flip.css";
+
+@theme inline {
+  --color-primary: var(--c-primary);
+  --color-secondary: var(--c-secondary);
+  --color-surface: var(--c-bg);
+  --color-card: var(--c-surface);
+  --color-ink: var(--c-text);
+  --color-muted: var(--c-muted);
+  --font-heading: var(--f-heading);
+  --font-body: var(--f-body);
+  --font-script: var(--f-script);
+  --font-deva: var(--f-deva);
+  --font-jost: var(--font-jost-variable);
+}
+
+:root {
+  --c-primary: #7a2638;
+  --c-secondary: #c9a24b;
+  --c-bg: #fff8f0;
+  --c-surface: #ffffff;
+  --c-text: #392321;
+  --c-muted: #7a625c;
+  --f-heading: Georgia, serif;
+  --f-body: system-ui, sans-serif;
+  --f-script: cursive;
+  --f-deva: serif;
+  --section-block-space: clamp(3.25rem, 8svh, 5rem);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+html.is-locked,
+html.is-modal {
+  overflow: hidden;
+  height: 100%;
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  background: var(--c-bg);
+  color: var(--c-text);
+  font-family: var(--f-body);
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--f-heading);
+  font-weight: 500;
+}
+
+/* Elements revealed by GSAP start hidden; JS shows them (or reduced motion does). */
+.js-reveal,
+[data-reveal-item] {
+  opacity: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .js-reveal,
+  [data-reveal-item] {
+    opacity: 1 !important;
+  }
+}
+
+.gold-text {
+  background: linear-gradient(120deg, #7d5a14, #a8832f 45%, #86621a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-frame {
+  border: 1px solid color-mix(in srgb, var(--c-secondary) 70%, transparent);
+}
+
+.couple-photo--bride {
+  object-position: center 10%;
+  box-shadow:
+    inset 0 0 0 5px var(--c-bg),
+    inset 0 0 0 6px color-mix(in srgb, var(--c-secondary) 45%, transparent);
+}
+
+.paper {
+  background-color: var(--c-bg);
+}
+
+.footer-floral-pattern {
+  background-repeat: repeat;
+  background-position: center;
+  background-size: 80px 120px;
+  opacity: 0.38;
+}
+
+.save-date-pull-handle {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.save-date-heading {
+  position: relative;
+  z-index: 1;
+}
+
+.save-date-eyebrow {
+  margin-bottom: 0.85rem;
+  color: #f3d889;
+  font-family: var(--font-heading);
+  font-size: clamp(0.78rem, 1.8vw, 1.05rem);
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  line-height: 1.5;
+  text-shadow: 0 2px 6px rgb(34 3 14 / 90%);
+  text-transform: uppercase;
+}
+
+.save-date-title {
+  color: #fff7e6;
+  font-family: var(--font-heading);
+  font-size: clamp(2.6rem, 7vw, 4.5rem);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+  text-shadow: 0 3px 12px rgb(34 3 14 / 85%);
+}
+
+.save-date-description {
+  max-width: 34rem;
+  margin: 1.1rem auto 0;
+  color: #fffaf4;
+  font-family: var(--font-heading);
+  font-size: clamp(0.95rem, 1.6vw, 1.15rem);
+  line-height: 1.7;
+  text-shadow: 0 2px 5px rgb(34 3 14 / 90%);
+}
+
+.save-date-celebration-petal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 18px;
+  height: 18px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.invitation-cover {
+  background: #fff5ee;
+}
+
+.invitation-section-spacing {
+  padding-block: var(--section-block-space);
+}
+
+.section-divider-both,
+.section-divider-bottom {
+  position: relative;
+}
+
+.section-divider-both::before,
+.section-divider-both::after,
+.section-divider-bottom::after {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  min-height: 2rem;
+  aspect-ratio: 2405 / 198;
+  background-image: url("/images/reference/section_divider-5eb986.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  content: "";
+  pointer-events: none;
+}
+
+.section-divider-both::before {
+  top: 0;
+  transform: translateY(-50%);
+}
+
+.section-divider-both::after,
+.section-divider-bottom::after {
+  bottom: 0;
+  transform: translateY(50%);
+}
+
+.hero-section-divider,
+.hero-section-divider + .invitation-scroll-section {
+  --hero-divider-offset: clamp(6px, 0.7vw, 10px);
+}
+
+.hero-section-divider::after {
+  bottom: calc(0px - var(--hero-divider-offset));
+}
+
+.hero-section-divider + .invitation-scroll-section::before {
+  top: var(--hero-divider-offset);
+}
+
+.hero-section-content {
+  padding-top: var(--section-block-space);
+}
+
+@media (min-width: 768px) {
+  .hero-banner-background {
+    background-color: #f7e3cc;
+  }
+
+  .hero-banner-background img {
+    object-fit: contain;
+    transform-origin: center;
+  }
+
+  .hero-banner-background.is-revealed img {
+    animation: hero-banner-zoom-in 24s ease-in-out both;
+  }
+}
+
+.hero-title-hanging {
+  transform-origin: 50% 0;
+  animation: hero-title-hang 6s ease-in-out infinite;
+}
+
+.hero-section-scroll-hint {
+  bottom: max(var(--section-block-space), env(safe-area-inset-bottom));
+}
+
+.footer-section-content {
+  min-height: calc(100svh - 2 * var(--section-block-space));
+}
+
+.invitation-opening-backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: #fff5ee;
+  background-image: url("/images/reference/Subtle-Ivory-Paper-Texture.webp");
+  background-position: center;
+  background-repeat: repeat;
+  background-size: 600px auto;
+}
+
+.invitation-opening-artwork {
+  position: relative;
+  display: block;
+  width: min(92vw, calc((100dvh - 1.5rem) * 0.5625), 700px);
+  aspect-ratio: 9 / 16;
+}
+
+.invitation-scroll-section {
+  position: relative;
+  display: flex;
+  min-height: 100svh;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 1.5rem 1rem;
+}
+
+.invitation-scroll-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-color: #fff5ee;
+  background-image: url("/images/reference/Subtle-Ivory-Paper-Texture.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.invitation-scroll-backdrop::before {
+  position: absolute;
+  inset: 0;
+  background: url("/images/reference/footer-floral-pattern.svg") repeat center / 112px 184px;
+  content: "";
+  opacity: 0.28;
+  pointer-events: none;
+}
+
+.invitation-scroll-shell {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: min(92vw, calc((100svh - 3rem) / 1.14 * 0.65), 700px);
+  aspect-ratio: 0.65;
+  container-type: inline-size;
+  will-change: clip-path, transform;
+}
+
+.invitation-scroll-frame {
+  z-index: 0;
+  object-fit: fill;
+  pointer-events: none;
+  transform: scale(1.03, 1.14);
+}
+
+.invitation-scroll-content {
+  position: absolute;
+  z-index: 1;
+  inset: 11.5% 8% 21.5%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  color: #482b25;
+  text-align: center;
+}
+
+.invitation-scroll-emblem {
+  position: relative;
+  flex: 0 0 19%;
+  width: 22%;
+}
+
+.invitation-scroll-shloka {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  color: #b9663c;
+  font-family: var(--font-deva), serif;
+  font-size: clamp(0.65rem, 3.2cqw, 1.25rem);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.invitation-scroll-parents {
+  display: block;
+  max-width: 92%;
+  color: #a35431;
+  font-family: var(--f-body);
+  font-size: clamp(0.62rem, 3.2cqw, 1.25rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.invitation-scroll-request {
+  display: block;
+  max-width: 80%;
+  font-family: var(--f-heading);
+  font-size: clamp(0.66rem, 3.2cqw, 1.25rem);
+  font-style: italic;
+  line-height: 1.3;
+}
+
+.invitation-scroll-couple {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 100%;
+  color: #913e55;
+  font-family: var(--f-heading);
+  line-height: 1.05;
+}
+
+.invitation-scroll-name {
+  max-width: 100%;
+  font-size: clamp(1rem, 6cqw, 2.75rem);
+  white-space: nowrap;
+}
+
+.invitation-scroll-and {
+  color: #c9774f;
+  font-family: var(--f-script);
+  font-size: clamp(1.15rem, 5.6cqw, 2.2rem);
+  font-style: italic;
+  line-height: 1;
+}
+
+.invitation-scroll-relation {
+  font-family: var(--f-heading);
+  font-size: clamp(0.78rem, 3.2cqw, 1.25rem);
+  line-height: 1.1;
+}
+
+.invitation-scroll-hashtag {
+  color: #c9774f;
+  font-family: var(--f-heading);
+  font-size: clamp(0.75rem, 3.3cqw, 1.25rem);
+}
+
+@media (max-width: 640px) {
+  .invitation-scroll-shell {
+    width: min(92vw, calc((100svh - 3rem) / 1.14 * 0.5628), 700px);
+    aspect-ratio: 941 / 1672;
+  }
+
+  .invitation-scroll-content {
+    inset: 12% 8% 21.5%;
+  }
+
+  .invitation-scroll-parents {
+    max-width: 80%;
+    font-size: clamp(0.68rem, 3.2cqw, 1.25rem);
+    text-wrap: balance;
+  }
+
+  .invitation-scroll-name {
+    font-size: clamp(1rem, 5.2cqw, 1.55rem);
+  }
+
+  .invitation-scroll-and {
+    font-size: clamp(1.15rem, 4.8cqw, 1.4rem);
+  }
+}
+
+.save-date-door {
+  background-color: #f5ebd6;
+  background-position: center;
+  background-size: cover;
+  box-shadow: inset 0 0 20px rgb(124 83 21 / 13%);
+}
+
+.save-date-door:first-child {
+  border-right-width: 2px;
+}
+
+.save-date-door:nth-child(2) {
+  border-left-width: 2px;
+}
+
+/*
+  Book-flip ("Wedding Functions" interactive book) styles have moved to
+  src/components/invitation/book-flip/book-flip.css and are imported at the
+  top of this file. Do not re-add .wedding-book-*, .wedding-flipbook-*,
+  .event-book-page*, or .stf__* rules here — they belong exclusively to
+  that isolated component.
+*/
+
+.gallery-stage {
+  padding-block: clamp(1.5rem, 5svh, 5rem);
+}
+
+.gallery-viewport {
+  container-type: size;
+}
+
+.gallery-photo-frame {
+  /* 4:5 photo that also fits the height between heading and controls */
+  width: min(74vw, 430px, calc((100cqh - 2rem) * 0.8));
+  border: 7px solid #fffdf8;
+  box-shadow:
+    0 22px 48px rgb(53 35 25 / 24%),
+    0 0 0 1px rgb(197 158 84 / 72%);
+}
+
+.decoration-layer-global {
+  position: fixed;
+  z-index: 35;
+  inset: 0;
+  overflow: hidden;
+}
+
+.decoration-item {
+  top: var(--decoration-top, auto);
+  right: var(--decoration-right, auto);
+  bottom: var(--decoration-bottom, auto);
+  left: var(--decoration-left, auto);
+  width: var(--decoration-width, auto);
+  height: var(--decoration-height, auto);
+  will-change: transform, opacity;
+}
+
+.decoration-item[data-decoration$="-lantern"] .decoration-motion {
+  transform-origin: top center;
+}
+
+.decoration-motion,
+.decoration-sprite-frame {
+  display: block;
+}
+
+.decoration-sprite-frame {
+  background-repeat: no-repeat;
+  background-size: 600% 100%;
+}
+
+@media (max-width: 767px) {
+  .decoration-item {
+    top: var(--decoration-mobile-top, var(--decoration-top, auto));
+    right: var(--decoration-mobile-right, var(--decoration-right, auto));
+    bottom: var(--decoration-mobile-bottom, var(--decoration-bottom, auto));
+    left: var(--decoration-mobile-left, var(--decoration-left, auto));
+    width: var(--decoration-mobile-width, var(--decoration-width, auto));
+    height: var(--decoration-mobile-height, var(--decoration-height, auto));
+  }
+}
+
+@keyframes scroll-cue {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(8px);
+    opacity: 1;
+  }
+}
+
+@keyframes hero-title-hang {
+  0%,
+  100% {
+    transform: rotate(-0.65deg);
+  }
+  50% {
+    transform: rotate(0.65deg);
+  }
+}
+
+@keyframes hero-banner-zoom-in {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.12);
+  }
+}
+
+.animate-scroll-cue {
+  animation: scroll-cue 1.8s ease-in-out infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+.animate-pulse-ring {
+  animation: pulse-ring 2.2s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-banner-background.is-revealed img {
+    animation: none;
+  }
+
+  .hero-title-hanging,
+  .animate-scroll-cue,
+  .animate-pulse-ring {
+    animation: none;
+  }
+}
+
+/* Swiper tweaks */
+.gallery-swiper .swiper-slide {
+  transition: filter 0.4s ease;
+}
+.gallery-swiper .swiper-slide:not(.swiper-slide-active) {
+  filter: saturate(0.7) brightness(0.9);
+}
+.gallery-swiper .swiper-slide-active {
+  z-index: 20 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-scroll-section {
+    height: auto !important;
+  }
+  .gallery-scroll-section > .sticky {
+    position: relative;
+    top: auto;
+    height: auto;
+    min-height: 100svh;
+  }
+}
+
+/* Gold that stays legible as text on the ivory backgrounds */
+@layer components {
+  .gold-ink {
+    color: color-mix(in srgb, var(--c-secondary) 58%, #3b2300);
+  }
+}
+
+@keyframes lightbox-in { from { opacity: 0; } }
+.gallery-lightbox {
+  animation: lightbox-in 0.3s ease-out;
+  overscroll-behavior: contain;
+}
+
+/* Keep the closing lines clear of the floating music button */
+@media (max-width: 767px) {
+  .footer-section-content { padding-bottom: 4.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-lightbox { animation: none; }
+}

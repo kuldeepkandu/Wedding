@@ -1,0 +1,461 @@
+{
+  "site": {
+    "title": "{groom.name} & {bride.name} — Wedding Invitation",
+    "description": "Join us for the wedding celebration of {groom.name} and {bride.name}.",
+    "lang": "en",
+    "favicon": "/images/reference/Ganesha-Emblem.png",
+    "url": "https://example.com",
+    "locale": "en_IN",
+    "ogImage": "/images/reference/Shubh-Aarambh-Desktop.webp",
+    "themeColor": "#7A2638",
+    "keywords": ["wedding invitation", "Indian wedding", "save the date"],
+    "share": {
+      "title": "{groom.firstName} & {bride.firstName} are getting married!",
+      "description": "{wedding.dateLabel} · {wedding.venue}. Tap to open our invitation.",
+      "image": "/images/reference/Shubh-Aarambh-Desktop.webp",
+      "twitterHandle": ""
+    }
+  },
+
+  "theme": {
+    "primaryColor": "#7A2638",
+    "secondaryColor": "#C9A24B",
+    "backgroundColor": "#FFF8F0",
+    "surfaceColor": "#FFFFFF",
+    "textColor": "#392321",
+    "mutedTextColor": "#7a625c",
+    "headingFont": "Cormorant Garamond",
+    "bodyFont": "Poppins",
+    "scriptFont": "Great Vibes",
+    "devanagariFont": "Noto Serif Devanagari"
+  },
+
+  "animations": {
+    "enabled": true,
+    "smoothScroll": true,
+    "scrollDuration": 1.2,
+    "revealDuration": 1,
+    "parallaxEnabled": true,
+    "mobileParallaxFactor": 0.5,
+    "petalCount": 20,
+    "mobilePetalCount": 12,
+    "reducedMotionSupport": true
+  },
+
+  "music": {
+    "enabled": true,
+    "autoplay": true,
+    "startOnOpen": false,
+    "src": "/music/Din%20Shagna%20(Official%20Video)%20Mitti%20_%20Folk%20Vibes%20of%20Punjab,%20Manan%20Bhardwaj%20_%20Latest%20Punjabi%20Songs%202023%20%5B780FK-oH1Ks%5D.mp3",
+    "startAtSeconds": 26,
+    "loop": true,
+    "volume": 0.6,
+    "showVolume": true,
+    "labels": { "play": "Play music", "pause": "Pause music", "volume": "Volume" }
+  },
+
+  "decorations": [
+    {
+      "id": "falling-petals",
+      "src": "/images/reference/rose-petal.webp",
+      "positionMode": "fixed",
+      "zIndex": 35,
+      "count": 20,
+      "mobileCount": 12,
+      "position": {
+        "desktop": { "width": "22px", "height": "22px" },
+        "mobile": { "width": "15px", "height": "15px" }
+      },
+      "animation": {
+        "type": "fall",
+        "duration": 13.2,
+        "stagger": 0.48,
+        "drift": 76,
+        "rotation": 480,
+        "repeat": -1,
+        "ease": "none"
+      }
+    }
+  ],
+
+  "couple": {
+    "groom": {
+      "name": "Kuldeep Kumar Kandu",
+      "father": "Chhotel Kandu",
+      "mother": "Asha Devi",
+      "image": "/images/groom.png",
+      "imageAlt": "Kuldeep Kumar Kandu"
+    },
+    "bride": {
+      "name": "Bandana Maddeshiya",
+      "father": "Brijesh Maddeshiya",
+      "mother": "Suman Devi",
+      "image": "/images/bride.jpeg",
+      "imageAlt": "Bandana Maddeshiya"
+    }
+  },
+
+  "wedding": {
+    "date": "2027-03-01",
+    "time": "7:00 PM",
+    "startTime": "19:00",
+    "timezone": "Asia/Kolkata",
+    "utcOffset": "+05:30",
+    "venue": "Mujahana Lala (Bhujauli), Rampur Awasthi, Deoria, Uttar Pradesh",
+    "mapUrl": "https://maps.google.com/?q=Mujahana+Lala+%28Bhujauli%29%2C+Rampur+Awasthi%2C+Deoria%2C+Uttar+Pradesh",
+    "hashtag": "#ForeverTogether"
+  },
+
+  "sections": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "enabled": true,
+      "eyebrow": "The Wedding Invitation Of",
+      "title": "{groom.name} & {bride.name}",
+      "emblem": "/images/reference/Ganesha-Emblem.png",
+      "backgroundImage": "/images/reference/Shubh-Aarambh-Desktop.webp",
+      "mobileBackgroundImage": "/images/reference/Shubh-Aarambh-Mobile.webp",
+      "scrollLabel": "Scroll",
+      "animation": "parallaxReveal",
+      "decorations": [
+        {
+          "id": "hero-flying-doves",
+          "src": "/images/reference/flying-dove.gif",
+          "alt": "A white dove flying across the invitation",
+          "count": 7,
+          "mobileCount": 6,
+          "zIndex": 2,
+          "position": {
+            "desktop": { "top": "8%", "left": "-8%", "width": "58px", "height": "116px" },
+            "mobile": { "top": "5%", "left": "-8%", "width": "38px", "height": "76px" }
+          },
+          "animation": { "type": "fly", "duration": 24, "delay": -3.5, "ease": "none" }
+        },
+        {
+          "id": "hero-floral-top-left",
+          "src": "/images/reference/Blush-Floral.webp",
+          "zIndex": 1,
+          "position": {
+            "desktop": { "top": "0", "left": "0", "width": "clamp(170px, 20vw, 300px)", "height": "clamp(170px, 20vw, 300px)" },
+            "mobile": { "top": "0", "left": "-5%", "width": "34vw", "height": "34vw" }
+          }
+        },
+        {
+          "id": "hero-floral-top-right",
+          "src": "/images/reference/Blush-Floral.webp",
+          "flipX": true,
+          "zIndex": 1,
+          "position": {
+            "desktop": { "top": "0", "right": "0", "width": "clamp(170px, 20vw, 300px)", "height": "clamp(170px, 20vw, 300px)" },
+            "mobile": { "top": "0", "right": "-5%", "width": "34vw", "height": "34vw" }
+          }
+        },
+        {
+          "id": "hero-left-lantern",
+          "src": "/images/reference/lantern.webp",
+          "zIndex": 2,
+          "position": {
+            "desktop": { "top": "3%", "left": "8%", "width": "clamp(72px, 10vw, 145px)", "height": "clamp(145px, 22vw, 230px)" },
+            "mobile": { "top": "2%", "left": "1%", "width": "54px", "height": "110px" }
+          },
+          "animation": { "type": "sway", "duration": 3, "amplitude": 4 }
+        },
+        {
+          "id": "hero-right-lantern",
+          "src": "/images/reference/lantern.webp",
+          "zIndex": 2,
+          "position": {
+            "desktop": { "top": "3%", "right": "8%", "width": "clamp(72px, 10vw, 145px)", "height": "clamp(145px, 22vw, 230px)" },
+            "mobile": { "top": "2%", "right": "1%", "width": "54px", "height": "110px" }
+          },
+          "animation": { "type": "sway", "duration": 3, "delay": 0.3, "amplitude": 4 }
+        }
+      ]
+    },
+    {
+      "id": "opening",
+      "type": "invitationCover",
+      "enabled": true,
+      "eyebrow": "The Wedding Invitation Of",
+      "title": "{groom.name} & {bride.name}",
+      "tapLabel": "Tap to reveal the invitation",
+      "scrollLabel": "Scroll",
+      "poster": "/images/reference/Scroll-Frame.webp",
+      "openingPoster": "/images/reference/cover-poster-2.jpg",
+      "emblem": "/images/reference/Ganesha-Emblem.png",
+      "video": "/videos/shubh-aarambh.mp4",
+      "petalImage": "/images/reference/rose-petal.webp",
+      "animation": "cinematicReveal"
+    },
+    {
+      "id": "couple",
+      "type": "couple",
+      "enabled": true,
+      "eyebrow": "Getting to Know Us",
+      "title": "Meet The Couple",
+      "subtitle": "Two hearts, one beautiful journey together.",
+      "hashtag": "{wedding.hashtag}",
+      "people": [
+        { "ref": "groom", "label": "The Groom", "relation": "Son of" },
+        { "ref": "bride", "label": "The Bride", "relation": "Daughter of" }
+      ],
+      "backgroundImage": "/images/reference/Subtle-Ivory-Paper-Texture.webp",
+      "backgroundSize": "600px auto",
+      "backgroundRepeat": "repeat",
+      "photoFrame": "/images/reference/Ornate-Golden-Diamond-Floral-Frame.png",
+      "connectorImage": "/images/reference/icon1-8c3664.svg",
+      "quote": "Two hearts, one beautiful journey — tied with a sacred thread and a garland of jasmine.",
+      "animation": "fadeUp",
+      "decorations": [
+        {
+          "id": "couple-floral-top-left",
+          "src": "/images/reference/Blush-Floral.webp",
+          "zIndex": 1,
+          "position": {
+            "desktop": { "top": "0", "left": "0", "width": "clamp(170px, 20vw, 300px)", "height": "clamp(170px, 20vw, 300px)" },
+            "mobile": { "top": "0", "left": "-5%", "width": "34vw", "height": "34vw" }
+          }
+        },
+        {
+          "id": "couple-floral-top-right",
+          "src": "/images/reference/Blush-Floral.webp",
+          "flipX": true,
+          "zIndex": 1,
+          "position": {
+            "desktop": { "top": "0", "right": "0", "width": "clamp(170px, 20vw, 300px)", "height": "clamp(170px, 20vw, 300px)" },
+            "mobile": { "top": "0", "right": "-5%", "width": "34vw", "height": "34vw" }
+          }
+        },
+        {
+          "id": "couple-floral-bottom-left",
+          "src": "/images/reference/Blush-Floral.webp",
+          "flipY": true,
+          "zIndex": 1,
+          "position": {
+            "desktop": { "bottom": "0", "left": "0", "width": "clamp(170px, 20vw, 300px)", "height": "clamp(170px, 20vw, 300px)" },
+            "mobile": { "bottom": "0", "left": "-5%", "width": "34vw", "height": "34vw" }
+          }
+        },
+        {
+          "id": "couple-floral-bottom-right",
+          "src": "/images/reference/Blush-Floral.webp",
+          "flipX": true,
+          "flipY": true,
+          "zIndex": 1,
+          "position": {
+            "desktop": { "bottom": "0", "right": "0", "width": "clamp(170px, 20vw, 300px)", "height": "clamp(170px, 20vw, 300px)" },
+            "mobile": { "bottom": "0", "right": "-5%", "width": "34vw", "height": "34vw" }
+          }
+        },
+        {
+          "id": "couple-left-lantern",
+          "src": "/images/reference/lantern.webp",
+          "zIndex": 1,
+          "position": {
+            "desktop": { "top": "3%", "left": "8%", "width": "clamp(72px, 10vw, 145px)", "height": "clamp(145px, 22vw, 230px)" },
+            "mobile": { "top": "2%", "left": "1%", "width": "17vw", "height": "34vw" }
+          },
+          "animation": { "type": "sway", "duration": 3, "amplitude": 4 }
+        },
+        {
+          "id": "couple-right-lantern",
+          "src": "/images/reference/lantern.webp",
+          "zIndex": 2,
+          "position": {
+            "desktop": { "top": "3%", "right": "8%", "width": "clamp(72px, 10vw, 145px)", "height": "clamp(145px, 22vw, 230px)" },
+            "mobile": { "top": "2%", "right": "1%", "width": "17vw", "height": "34vw" }
+          },
+          "animation": { "type": "sway", "duration": 3, "delay": 0.3, "amplitude": 4 }
+        },
+        {
+          "id": "couple-rising-hearts",
+          "src": "/images/reference/icon1-8c3664.svg",
+          "count": 6,
+          "mobileCount": 3,
+          "zIndex": 3,
+          "opacity": 0.55,
+          "position": {
+            "desktop": { "bottom": "7%", "width": "14px", "height": "14px" },
+            "mobile": { "bottom": "6%", "width": "11px", "height": "11px" }
+          },
+          "animation": { "type": "rise", "duration": 9.8, "stagger": 1.2, "ease": "none" }
+        }
+      ]
+    },
+    {
+      "id": "save-the-date",
+      "type": "saveTheDate",
+      "enabled": true,
+      "backgroundImage": "/images/reference/red-bg.webp",
+      "backgroundSize": "900px auto",
+      "backgroundRepeat": "repeat",
+      "eyebrow": "A Little Surprise",
+      "title": "Save The Date",
+      "description": "Behind this seal lies a date that will begin our forever. Pull down to discover our special day.",
+      "sealLabel": "Pull down",
+      "revealedLabel": "We're Getting Married",
+      "pullLabel": "Pull Down to Reveal",
+      "celebrationPetalImage": "/images/reference/rose-petal.webp",
+      "celebrationPetalCount": 28,
+      "unitLabels": ["Days", "Hours", "Minutes", "Seconds"],
+      "animation": "scaleIn",
+      "doorImage": "/images/reference/Warm-Ivory.webp",
+      "pullImage": "/images/reference/Gold-PULL.webp"
+    },
+    {
+      "id": "gallery",
+      "type": "gallery",
+      "enabled": false,
+      "backgroundImage": "/images/reference/Subtle-Ivory-Paper-Texture.webp",
+      "backgroundSize": "600px auto",
+      "backgroundRepeat": "repeat",
+      "eyebrow": "Captured Moments",
+      "title": "Photo Memories",
+      "subtitle": "Every smile, every laugh, every stolen glance — captured forever.",
+      "scrollLabel": "Swipe",
+      "images": [
+        { "src": "/images/reference/gallery-1.webp", "alt": "A joyful wedding memory", "caption": "" },
+        { "src": "/images/reference/gallery-2.webp", "alt": "A joyful wedding memory", "caption": "" },
+        { "src": "/images/reference/gallery-3.webp", "alt": "A joyful wedding memory", "caption": "" },
+        { "src": "/images/reference/gallery-4.webp", "alt": "A joyful wedding memory", "caption": "" },
+        { "src": "/images/reference/gallery-5.webp", "alt": "A joyful wedding memory", "caption": "" },
+        { "src": "/images/reference/gallery-6.webp", "alt": "A joyful wedding memory", "caption": "" }
+      ]
+    },
+    {
+      "id": "events",
+      "type": "weddingEvents",
+      "enabled": true,
+      "backgroundImage": "/images/reference/Subtle-Ivory-Paper-Texture.webp",
+      "backgroundSize": "600px auto",
+      "backgroundRepeat": "repeat",
+      "coverImage": "/images/reference/Invitation-Backdrop.webp",
+      "bookTexture": "/images/reference/Subtle-Ivory-Paper-Texture.webp",
+      "coverEmblem": "/images/reference/Ganesha-Emblem-1.png",
+      "tapLabel": "tab the cover to open",
+      "book": {
+        "pageWidth": 510,
+        "pageHeight": 686,
+        "portraitPageWidth": 527,
+        "portraitPageHeight": 724,
+        "mobilePageWidth": 333,
+        "mobilePageHeight": 592,
+        "flippingTime": 900,
+        "maxShadowOpacity": 0.34
+      },
+      "title": "Wedding Functions",
+      "ornament": "❦",
+      "subtitle": "We would love to see you at each one.",
+      "labels": {
+        "close": "Close",
+        "next": "Next",
+        "previous": "Previous",
+        "end": "End",
+        "directions": "Get Directions",
+        "calendar": "Add to Calendar",
+        "eventPrefix": "Event",
+        "dressCode": "Dress code",
+        "notes": "Note",
+        "open": "View details"
+      },
+      "events": [
+        {
+          "id": "subh-tilak",
+          "title": "Subh Tilak",
+          "date": "2027-02-25",
+          "time": "9:00 PM",
+          "startTime": "09:00",
+          "durationHours": 3,
+          "description": "A joyful tilak ceremony with family blessings.",
+          "venue": "Mujahana Lala (Bhujauli), Rampur Awasthi, Deoria, Uttar Pradesh",
+          "image": "/images/reference/wedding-mehndi.webp",
+          "mapUrl": "https://maps.google.com/?q=Mujahana+Lala+%28Bhujauli%29%2C+Rampur+Awasthi%2C+Deoria%2C+Uttar+Pradesh",
+          "animation": "reveal"
+        },
+        {
+          "id": "subh-haldi",
+          "title": "Subh Haldi",
+          "date": "2027-02-28",
+          "time": "6:00 PM onwards",
+          "startTime": "18:00",
+          "durationHours": 3,
+          "description": "Turmeric, marigolds and laughter as we celebrate together.",
+          "venue": "Mujahana Lala (Bhujauli), Rampur Awasthi, Deoria, Uttar Pradesh",
+          "image": "/images/reference/wedding-haldi.webp",
+          "mapUrl": "https://maps.google.com/?q=Mujahana+Lala+%28Bhujauli%29%2C+Rampur+Awasthi%2C+Deoria%2C+Uttar+Pradesh",
+          "animation": "reveal"
+        },
+        {
+          "id": "subh-vivah",
+          "title": "Subh Vivah",
+          "date": "2027-03-01",
+          "time": "7:00 PM",
+          "startTime": "19:00",
+          "durationHours": 3,
+          "description": "The sacred wedding ceremony under the floral mandapam, amid music and blessings.",
+          "venue": "Mujahana Lala (Bhujauli), Rampur Awasthi, Deoria, Uttar Pradesh",
+          "image": "/images/reference/wedding.webp",
+          "mapUrl": "https://maps.google.com/?q=Mujahana+Lala+%28Bhujauli%29%2C+Rampur+Awasthi%2C+Deoria%2C+Uttar+Pradesh",
+          "animation": "reveal"
+        },
+        {
+          "id": "family-gathering-farewell",
+          "title": "Family Gathering & Farewell",
+          "date": "2027-03-02",
+          "time": "7:00 PM",
+          "startTime": "19:00",
+          "durationHours": 3,
+          "description": "A warm family gathering to celebrate together and bid farewell.",
+          "venue": "Mujahana Lala (Bhujauli), Rampur Awasthi, Deoria, Uttar Pradesh",
+          "image": "/images/reference/wedding-reception.webp",
+          "mapUrl": "https://maps.google.com/?q=Mujahana+Lala+%28Bhujauli%29%2C+Rampur+Awasthi%2C+Deoria%2C+Uttar+Pradesh",
+          "animation": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "rsvp",
+      "type": "rsvp",
+      "enabled": true,
+      "backgroundImage": "/images/reference/red-bg.webp",
+      "backgroundSize": "cover",
+      "sceneImage": "/images/reference/wedding-vanue.webp",
+      "mapEmbedUrl": "https://maps.google.com/maps?q=Mujahana%20Lala%20%28Bhujauli%29%2C%20Rampur%20Awasthi%2C%20Deoria%2C%20Uttar%20Pradesh&output=embed",
+      "eyebrow": "Our Celebration",
+      "title": "Wedding Venue & Directions",
+      "description": "Find your way to Mujahana Lala (Bhujauli), Rampur Awasthi, Deoria, Uttar Pradesh.",
+      "footerNote": "We can't wait to celebrate with you"
+    },
+    {
+      "id": "footer",
+      "type": "footer",
+      "enabled": true,
+      "backgroundImage": "/images/reference/Subtle-Ivory-Paper-Texture.webp",
+      "backgroundSize": "600px auto",
+      "backgroundRepeat": "repeat",
+      "patternImage": "/images/reference/footer-floral-pattern.svg",
+      "quote": "Two souls, one heart, one beautiful journey.",
+      "sealImage": "/images/reference/Seal-Badge.webp",
+      "monogram": "{groom.initial} & {bride.initial}",
+      "names": "{groom.firstName} & {bride.firstName}",
+      "ornament": "❦ ✿ ❦",
+      "thanks": "Thank You for Being Part of Our Celebration",
+      "showDate": true,
+      "showVenue": true,
+      "credit": { "show": false, "text": "", "url": "" },
+      "decorations": [
+        {
+          "id": "footer-floral-seam",
+          "src": "/images/reference/footer-floral-seam.svg",
+          "fit": "fill",
+          "zIndex": 1,
+          "position": {
+            "desktop": { "top": "-16px", "left": "-3%", "width": "106%", "height": "124px" },
+            "mobile": { "top": "-10px", "left": "-4%", "width": "108%", "height": "100px" }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="190" viewBox="0 0 1600 190" fill="none">
+  <defs>
+    <g id="seam-leaf" fill="#506346">
+      <path d="M0 0C11-18 29-19 39-2C26 10 10 11 0 0Z"/>
+      <path d="M2-1L34-4" stroke="#cfb876" stroke-opacity=".55" stroke-width="1"/>
+    </g>
+    <g id="seam-bloom">
+      <ellipse cy="-19" rx="8" ry="15" fill="#f3d9d0"/>
+      <ellipse cx="18" cy="-6" rx="8" ry="15" transform="rotate(72 18 -6)" fill="#f7e7dc"/>
+      <ellipse cx="11" cy="15" rx="8" ry="15" transform="rotate(144 11 15)" fill="#eebfc1"/>
+      <ellipse cx="-11" cy="15" rx="8" ry="15" transform="rotate(-144 -11 15)" fill="#f7e7dc"/>
+      <ellipse cx="-18" cy="-6" rx="8" ry="15" transform="rotate(-72 -18 -6)" fill="#edc9c4"/>
+      <circle r="6" fill="#d2a84d"/>
+    </g>
+  </defs>
+  <path d="M-20 23C116 8 175 66 302 42S522 9 645 34s206 34 329 4 216-17 332 8 215 24 314-2" stroke="#9e7950" stroke-opacity=".52" stroke-width="3"/>
+  <g stroke="#536448" stroke-linecap="round" stroke-width="3">
+    <path d="M40 23c22 24 16 58 47 81m101-63c-18 27-9 54 12 86m122-88c14 25 4 63-17 83m136-85c-26 30-10 66 7 94m120-92c21 23 14 56-3 78m141-80c-28 25-16 69 6 92m118-89c22 20 24 55 1 82m123-87c-18 28-8 65 13 92m111-87c23 22 17 58-5 80m127-78c-22 30-9 65 10 89m119-87c18 20 13 56-8 79m130-75c-18 26-9 52 15 73"/>
+  </g>
+  <g>
+    <use href="#seam-leaf" transform="translate(48 38) rotate(34)"/>
+    <use href="#seam-leaf" transform="translate(72 69) rotate(198)"/>
+    <use href="#seam-leaf" transform="translate(155 39) rotate(146)"/>
+    <use href="#seam-leaf" transform="translate(180 75) rotate(18)"/>
+    <use href="#seam-leaf" transform="translate(276 50) rotate(34)"/>
+    <use href="#seam-leaf" transform="translate(302 78) rotate(196)"/>
+    <use href="#seam-leaf" transform="translate(394 36) rotate(156)"/>
+    <use href="#seam-leaf" transform="translate(418 81) rotate(22)"/>
+    <use href="#seam-leaf" transform="translate(514 45) rotate(35)"/>
+    <use href="#seam-leaf" transform="translate(534 73) rotate(204)"/>
+    <use href="#seam-leaf" transform="translate(635 47) rotate(158)"/>
+    <use href="#seam-leaf" transform="translate(659 87) rotate(28)"/>
+    <use href="#seam-leaf" transform="translate(758 39) rotate(34)"/>
+    <use href="#seam-leaf" transform="translate(782 75) rotate(198)"/>
+    <use href="#seam-leaf" transform="translate(880 44) rotate(154)"/>
+    <use href="#seam-leaf" transform="translate(904 82) rotate(22)"/>
+    <use href="#seam-leaf" transform="translate(1004 40) rotate(33)"/>
+    <use href="#seam-leaf" transform="translate(1028 73) rotate(198)"/>
+    <use href="#seam-leaf" transform="translate(1125 44) rotate(153)"/>
+    <use href="#seam-leaf" transform="translate(1150 84) rotate(26)"/>
+    <use href="#seam-leaf" transform="translate(1252 38) rotate(34)"/>
+    <use href="#seam-leaf" transform="translate(1276 75) rotate(198)"/>
+    <use href="#seam-leaf" transform="translate(1370 44) rotate(155)"/>
+    <use href="#seam-leaf" transform="translate(1394 82) rotate(22)"/>
+    <use href="#seam-leaf" transform="translate(1492 39) rotate(35)"/>
+    <use href="#seam-leaf" transform="translate(1516 74) rotate(198)"/>
+  </g>
+  <g>
+    <use href="#seam-bloom" transform="translate(112 52) scale(1.12)"/>
+    <use href="#seam-bloom" transform="translate(234 29) scale(.8)"/>
+    <use href="#seam-bloom" transform="translate(353 54) scale(1.1)"/>
+    <use href="#seam-bloom" transform="translate(472 28) scale(.82)"/>
+    <use href="#seam-bloom" transform="translate(590 51) scale(1.08)"/>
+    <use href="#seam-bloom" transform="translate(710 31) scale(.82)"/>
+    <use href="#seam-bloom" transform="translate(828 53) scale(1.12)"/>
+    <use href="#seam-bloom" transform="translate(946 30) scale(.82)"/>
+    <use href="#seam-bloom" transform="translate(1066 54) scale(1.1)"/>
+    <use href="#seam-bloom" transform="translate(1186 30) scale(.82)"/>
+    <use href="#seam-bloom" transform="translate(1306 51) scale(1.12)"/>
+    <use href="#seam-bloom" transform="translate(1426 29) scale(.82)"/>
+    <use href="#seam-bloom" transform="translate(1542 51) scale(1.08)"/>
+  </g>
+</svg>
