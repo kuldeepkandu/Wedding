@@ -4,10 +4,17 @@ interface Props {
   eyebrow?: string;
   title: string;
   subtitle?: string;
+  subtitleClassName?: string;
   className?: string;
 }
 
-export default function SectionHeading({ eyebrow, title, subtitle, className = "" }: Props) {
+export default function SectionHeading({
+  eyebrow,
+  title,
+  subtitle,
+  subtitleClassName = "",
+  className = "",
+}: Props) {
   return (
     <header className={`mx-auto max-w-2xl text-center ${className}`}>
       {eyebrow && (
@@ -17,7 +24,7 @@ export default function SectionHeading({ eyebrow, title, subtitle, className = "
       )}
       <h2 className="text-4xl leading-tight text-primary sm:text-5xl md:text-6xl">{fill(title)}</h2>
       {subtitle && (
-        <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-muted sm:text-base">
+        <p className={`section-heading-subtitle mx-auto mt-4 max-w-md leading-relaxed text-muted ${subtitleClassName}`}>
           {fill(subtitle)}
         </p>
       )}

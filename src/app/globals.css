@@ -223,6 +223,215 @@ h4 {
   padding-top: var(--section-block-space);
 }
 
+.section-heading-subtitle {
+  font-size: 0.875rem;
+  line-height: 1.625;
+}
+
+.hero-eyebrow {
+  color: var(--c-text);
+}
+
+.hero-eyebrow-text {
+  opacity: 0.7;
+}
+
+.rsvp-footer-note {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.rsvp-section-heading > p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.rsvp-section-heading > h2 {
+  color: #fff;
+}
+
+.footer-quote {
+  color: color-mix(in srgb, var(--c-secondary) 58%, #3b2300);
+  font-family: var(--f-script), cursive;
+  font-size: clamp(2rem, 4.5vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.footer-seal-monogram {
+  color: #fff;
+  font-family: var(--f-heading);
+  font-size: 1.5rem;
+  line-height: 1.5;
+}
+
+.footer-monogram {
+  color: transparent;
+  background: linear-gradient(120deg, #7d5a14, #a8832f 45%, #86621a);
+  background-clip: text;
+  font-family: var(--f-script), cursive;
+  font-size: 3.75rem;
+  line-height: 1.2;
+  -webkit-background-clip: text;
+}
+
+.footer-names {
+  color: var(--c-primary);
+  font-family: var(--f-heading);
+  font-size: 1.5rem;
+  line-height: 1.5;
+}
+
+.footer-thanks {
+  color: var(--c-primary);
+  font-family: var(--f-heading);
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+.footer-date,
+.footer-venue {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.footer-date {
+  color: var(--c-primary);
+}
+
+.footer-credit {
+  color: var(--c-primary);
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.footer-credit-text {
+  opacity: 0.65;
+}
+
+.footer-venue {
+  color: color-mix(in srgb, var(--c-primary) 80%, transparent);
+}
+
+.couple-section-heading > p:first-child {
+  margin: 0 0 0.75rem;
+  color: #9e7b31;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.couple-section-heading > h2 {
+  color: var(--c-primary);
+  font-family: var(--f-heading);
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.couple-section-hashtag {
+  margin-top: 1rem;
+  color: #a8832f;
+  font-size: 1.125rem;
+  letter-spacing: 0.1em;
+  text-align: center;
+}
+
+.couple-person-label {
+  color: #9e7b31;
+  font-size: 0.75rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+}
+
+.couple-person-name {
+  margin-top: 0.75rem;
+  color: var(--c-primary);
+  font-family: var(--f-heading);
+  font-size: 38px;
+  line-height: 1.4;
+}
+
+.couple-person-parents {
+  max-width: 20rem;
+  margin: 0.75rem auto 0;
+  color: var(--c-muted);
+  font-size: 0.875rem;
+  line-height: 1.625;
+}
+
+.couple-section-subtitle {
+  color: var(--c-muted);
+  font-family: var(--font-jost-variable), sans-serif;
+}
+
+.couple-section-quote-wrap {
+  max-width: 36rem;
+  margin: 6rem auto 0;
+  text-align: center;
+}
+
+.couple-section-quote {
+  color: var(--c-primary);
+  font-family: var(--f-script), cursive;
+  font-size: 28px;
+  line-height: 1.5;
+}
+
+@media (min-width: 640px) {
+  .section-heading-subtitle {
+    font-size: 1rem;
+  }
+
+  .footer-seal-monogram {
+    font-size: 1.875rem;
+  }
+
+  .footer-monogram {
+    font-size: 4.5rem;
+  }
+
+  .footer-names {
+    font-size: 1.875rem;
+  }
+
+  .footer-thanks {
+    font-size: 1.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .couple-section-heading > h2 {
+    font-size: 36px;
+    line-height: 1.25;
+  }
+
+  .couple-person-name {
+    margin-top: 0.5rem;
+    font-size: 36px;
+    line-height: 1.1;
+  }
+
+  .couple-person-parents {
+    margin-top: 0.5rem;
+  }
+
+  .couple-section-quote-wrap {
+    margin-top: 4rem;
+  }
+}
+
+.hero-title {
+  font-size: 2rem;
+  font-size: clamp(2rem, 9vw, 5.25rem);
+}
+
+@media (min-aspect-ratio: 8/9) {
+  .hero-title {
+    font-size: clamp(2rem, 8vh, 5.25rem);
+  }
+}
+
 @media (min-width: 768px) {
   .hero-banner-background {
     background-color: #f7e3cc;

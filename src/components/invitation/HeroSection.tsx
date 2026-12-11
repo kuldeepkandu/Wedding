@@ -70,15 +70,15 @@ export default function HeroSection({ section }: { section: HeroConfig }) {
         {section.eyebrow && (
           <p
             data-hero-item
-            className="js-reveal mb-[min(3vh,1.5rem)] text-xs font-semibold tracking-[0.3em] text-ink/70 uppercase sm:text-base"
+            className="hero-eyebrow js-reveal mb-[min(3vh,1.5rem)] text-xs font-semibold tracking-[0.3em] uppercase sm:text-base"
           >
-            {fill(section.eyebrow)}
+            <span className="hero-eyebrow-text">{fill(section.eyebrow)}</span>
           </p>
         )}
         <div className="hero-title-hanging">
           <h1
             data-hero-item
-            className="js-reveal font-heading text-[clamp(2rem,min(8vh,9vw),5.25rem)] leading-[1.05]"
+            className="js-reveal hero-title font-heading leading-[1.05]"
           >
             {titleParts.length === 2 ? (
               <>

@@ -31,7 +31,7 @@ export default function FooterSection({ section }: { section: FooterSectionConfi
         className="footer-section-content relative z-10 mx-auto flex w-full max-w-2xl flex-col items-center justify-between"
       >
         {section.quote && (
-          <p data-reveal-item className="font-script mx-auto max-w-3xl text-[clamp(2rem,4.5vw,3.5rem)] leading-[1.25] gold-ink">
+          <p data-reveal-item className="footer-quote mx-auto max-w-3xl">
             “{fill(section.quote)}”
           </p>
         )}
@@ -39,7 +39,7 @@ export default function FooterSection({ section }: { section: FooterSectionConfi
           <div data-reveal-item className="relative mx-auto mt-10 h-32 w-32 sm:mt-12 sm:h-36 sm:w-36">
             <Media src={section.sealImage} alt="" sizes="144px" className="object-contain" />
             {section.monogram && (
-              <span className="absolute inset-0 flex items-center justify-center pt-1 font-heading text-2xl text-white sm:text-3xl">
+              <span className="footer-seal-monogram absolute inset-0 flex items-center justify-center pt-1">
                 {fill(section.monogram)}
               </span>
             )}
@@ -47,13 +47,13 @@ export default function FooterSection({ section }: { section: FooterSectionConfi
         )}
         {section.monogram && (
           !section.sealImage && (
-            <p data-reveal-item className="gold-text font-script mt-8 text-6xl sm:text-7xl">
+            <p data-reveal-item className="footer-monogram mt-8">
               {fill(section.monogram)}
             </p>
           )
         )}
         {section.names && (
-          <p data-reveal-item className="mt-6 font-heading text-2xl text-primary sm:mt-8 sm:text-3xl">
+          <p data-reveal-item className="footer-names mt-6 sm:mt-8">
             {fill(section.names)}
           </p>
         )}
@@ -61,28 +61,30 @@ export default function FooterSection({ section }: { section: FooterSectionConfi
           <Ornament glyph={section.ornament} />
         </div>
         {section.thanks && (
-          <p data-reveal-item className="mt-5 font-heading text-lg text-primary sm:text-2xl">
+          <p data-reveal-item className="footer-thanks mt-5">
             {fill(section.thanks)}
           </p>
         )}
         {section.showDate !== false && (
-          <p data-reveal-item className="mt-6 text-sm text-primary">
+          <p data-reveal-item className="footer-date mt-6">
             {formatDate(wedding.wedding.date, locale)}
           </p>
         )}
         {section.showVenue !== false && (
-          <p data-reveal-item className="mt-1 text-sm text-primary/80">
+          <p data-reveal-item className="footer-venue mt-1">
             {wedding.wedding.venue}
           </p>
         )}
         {section.credit?.show && section.credit.text && (
-          <p data-reveal-item className="mt-8 text-xs text-primary/65">
+          <p data-reveal-item className="footer-credit mt-8">
             {section.credit.url ? (
-              <a href={section.credit.url} target="_blank" rel="noopener noreferrer" className="underline">
-                {section.credit.text}
-              </a>
+              <span className="footer-credit-text">
+                <a href={section.credit.url} target="_blank" rel="noopener noreferrer" className="underline">
+                  {section.credit.text}
+                </a>
+              </span>
             ) : (
-              section.credit.text
+              <span className="footer-credit-text">{section.credit.text}</span>
             )}
           </p>
         )}

@@ -23,10 +23,11 @@ export default function CoupleSection({ section }: { section: CoupleSectionConfi
           eyebrow={section.eyebrow}
           title={section.title}
           subtitle={section.subtitle}
-          className="[&_h2]:text-[34px] [&_h2]:leading-[1.5] [&_p:last-child]:font-jost md:[&_h2]:text-4xl md:[&_h2]:leading-tight"
+          subtitleClassName="couple-section-subtitle"
+          className="couple-section-heading"
         />
         {section.hashtag && (
-          <p className="gold-text mt-4 text-center text-lg tracking-widest">{fill(section.hashtag)}</p>
+          <p className="couple-section-hashtag">{fill(section.hashtag)}</p>
         )}
       </Reveal>
 
@@ -63,11 +64,11 @@ export default function CoupleSection({ section }: { section: CoupleSectionConfi
               </Reveal>
               <Reveal animation="fadeUp" delay={0.15} className="mt-10 md:mt-6">
                 {p.label && (
-                  <p className="text-xs tracking-[0.35em] gold-ink uppercase">{p.label}</p>
+                  <p className="couple-person-label">{p.label}</p>
                 )}
-                <h3 className="mt-3 text-[38px] leading-[1.4] text-primary md:mt-2 md:text-4xl md:leading-[1.1]">{person.name}</h3>
+                <h3 className="couple-person-name">{person.name}</h3>
                 {parents && (
-                  <p className="mx-auto mt-3 max-w-xs text-sm leading-relaxed text-muted md:mt-2">
+                  <p className="couple-person-parents">
                     {p.relation ? `${p.relation} ` : ""}
                     {parents}
                   </p>
@@ -85,8 +86,8 @@ export default function CoupleSection({ section }: { section: CoupleSectionConfi
       )}
 
       {section.quote && (
-        <Reveal animation="fadeIn" className="mx-auto mt-24 max-w-xl text-center md:mt-16">
-          <p className="font-script text-[28px] leading-[1.5] text-primary">
+        <Reveal animation="fadeIn" className="couple-section-quote-wrap">
+          <p className="couple-section-quote">
             “{fill(section.quote)}”
           </p>
         </Reveal>

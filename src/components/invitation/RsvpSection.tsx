@@ -23,14 +23,14 @@ export default function RsvpSection({ section }: { section: RsvpConfig }) {
         <Heart className="mx-auto mb-4 text-[#f3d889]" size={26} fill="currentColor" aria-hidden="true" />
       </Reveal>
       {section.footerNote && (
-        <p className="mb-6 text-center text-sm text-white/90 italic">{fill(section.footerNote)}</p>
+        <p className="rsvp-footer-note mb-6 text-center text-sm italic">{fill(section.footerNote)}</p>
       )}
       <Reveal animation={section.animation}>
         <SectionHeading
           eyebrow={section.eyebrow}
           title={section.title}
           subtitle={section.description}
-          className="[&_h2]:text-white [&_p]:text-white/80"
+          className="rsvp-section-heading"
         />
       </Reveal>
 
